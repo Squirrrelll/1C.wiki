@@ -1,1 +1,1 @@
-Welcome to the 1C hui!
+Welcome to the 1C!
